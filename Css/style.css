@@ -1,0 +1,683 @@
+/* todo ========> Global style <======== */
+*,
+*::after,
+*::before {
+    scroll-padding-top: 74px;
+}
+
+:root {
+    /* PRIMARY COLOR */
+    --color-primary: #cbfe1c;
+    /* GREEN COLORS */
+    --color-green-400: oklch(79.2% .209 151.711);
+    --color-green-600: oklch(62.7% .194 149.214);
+    /* GRAY COLORS */
+    --color-gray-300: oklch(87.2% .01 258.338);
+    --color-gray-400: oklch(70.7% .022 261.325);
+    --color-gray-600: oklch(44.6% .03 256.802);
+    --color-gray-700: oklch(37.3% .034 259.733);
+    --color-gray-800: oklch(27.8% .033 256.848);
+    --color-gray-900: oklch(21% .034 264.665);
+    /* Base Colors */
+    --color-white: #fff;
+    --black-color: #000;
+    --color-dark: #0b0e13;
+    --color-light: #f1f1f1;
+    /* TRANSITION */
+    --transition-05: 0.5s all;
+}
+
+.color-gray-400 {
+    color: var(--color-gray-400);
+}
+
+.color-main {
+    color: var(--color-primary);
+}
+
+.color-light {
+    color: var(--color-light);
+}
+
+.bg-main {
+    background-color: var(--color-primary);
+}
+
+.bg-card {
+    background-color: #1a1a1a;
+}
+
+.bg-dark-secondary {
+    background: var(--color-dark);
+}
+
+.bg-gray-800 {
+    background-color: var(--color-gray-800);
+}
+
+.input-bg {
+    background-color: var(--color-gray-700)
+}
+
+.border-gray-800 {
+    border: 1px solid var(--color-gray-800);
+}
+
+.input-border {
+    border: 1px solid var(--color-gray-600);
+}
+
+.border-sm {
+    border-top: 1px solid var(--color-gray-800);
+}
+
+/* FONT SIZES */
+.fs-14 {
+    font-size: 14px;
+}
+
+.fs-12 {
+    font-size: 12px;
+}
+
+.fs-20 {
+    font-size: 20px;
+}
+
+.fs-button {
+    font-size: 12px;
+}
+
+/* END FONT SIZES */
+.no-resize {
+    resize: none;
+}
+
+.p-60 {
+    padding-block: 60px;
+}
+
+::selection {
+    background-color: var(--color-primary);
+    color: var(--color-dark);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: "Days One", sans-serif;
+}
+
+a,
+span,
+li,
+input {
+    display: inline-block;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    margin: 0;
+}
+
+h2,
+p,
+a,
+h5,
+button,
+.footer {
+    font-family: "Chakra Petch", sans-serif;
+}
+
+img {
+    aspect-ratio: 3/2;
+    object-fit: cover;
+    display: block;
+    max-width: 100%;
+}
+
+ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+h1 span {
+    display: block;
+}
+
+h1 {
+    font-size: 31px;
+    line-height: 1.3;
+}
+
+h3 {
+    font-size: 21px;
+}
+
+/* START TITLE */
+
+.title h2::before {
+    content: "";
+    position: absolute;
+    background-image: linear-gradient(to right, transparent 0%, var(--color-primary) 50%, transparent 100%);
+    width: 60px;
+    height: 2px;
+    top: 10px;
+    right: 125px;
+}
+
+.title p {
+    font-size: 17px;
+}
+
+.title h2::after {
+    content: "";
+    position: absolute;
+    background-image: linear-gradient(to right, transparent 0%, var(--color-primary) 50%, transparent 100%);
+    width: 60px;
+    height: 2px;
+    top: 10px;
+    left: 125px;
+}
+
+/* END TITLE */
+/* START BUTTONS */
+.btn-shape {
+    background-color: var(--color-primary);
+    border: 1px solid var(--color-primary);
+    padding: 17px 30px;
+}
+
+.btn-regular {
+    background-color: transparent;
+    border: 1px solid var(--color-primary);
+    padding: 12px 30px;
+    transition: var(--transition-05);
+}
+
+.btn-regular:hover {
+    background-color: var(--color-primary);
+    border: 1px solid var(--color-primary);
+}
+
+.btn:hover {
+    background-color: #cbfe1ccc;
+    border-color: #cbfe1ccc;
+}
+
+.btn-wave::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, #0000, #fff6, #0000);
+    top: 0;
+    left: -100%;
+    transition: 1s left;
+}
+
+.btn-wave:hover::before {
+    left: 100%;
+}
+
+.btn-wave {
+    overflow: hidden;
+    position: relative;
+}
+
+.custom-btn {
+    width: 100%;
+}
+
+/* END BUTTONS */
+
+/* todo ========> END Global style <======== */
+/* ~ START NAVBAR */
+.nav-btn {
+    background-color: var(--color-primary);
+    color: var(--color-dark);
+    cursor: pointer;
+    border: none;
+}
+
+nav .navbar-nav .nav-link.active {
+    color: var(--color-primary);
+}
+
+nav .nav-link:hover {
+    color: var(--color-primary);
+}
+
+.navbar {
+    background-color: var(--color-dark);
+    border-bottom: 1px solid var(--color-gray-800);
+}
+
+nav .nav-link {
+    color: var(--color-white);
+}
+
+nav .navbar-brand:hover {
+    color: var(--color-primary);
+}
+
+nav .icon-hover {
+    transition: var(--transition-05);
+}
+
+.navbar-collapse.show {
+    border-top: 1px var(--color-gray-800) solid;
+}
+
+nav .icon-hover:hover {
+    color: var(--color-primary);
+    cursor: pointer;
+}
+
+nav .navbar-brand {
+    padding-top: 0;
+}
+
+/* ~ END NAVBAR */
+/* !START HEADER */
+.contact-us {
+    background-color: var(--color-gray-900);
+}
+
+.hero-section {
+    min-height: 100vh;
+    background-image: linear-gradient(#000000e0, #000000e0), url(../images/hero-bg.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+.hero-section p {
+    color: var(--color-gray-300);
+    padding-block: 10px;
+    font-size: 13px;
+    line-height: 1.5;
+    width: 90%;
+    margin: auto;
+}
+
+.hero-section .hero-image {
+    background-image: linear-gradient(to right, var(--color-primary), var(--color-green-400));
+    padding: 4px;
+    border-radius: 12px;
+}
+
+.hero-section .hero-image .active-shape {
+    bottom: -20px;
+    left: -12px;
+}
+
+/* ! END HEADER */
+/* ^START OUR GAMES SECTION */
+
+.slider-arrow:hover {
+    border: 3px solid var(--color-primary);
+}
+
+.slider-arrow {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid var(--color-gray-700);
+    background: transparent;
+    transition: var(--transition-05);
+}
+
+.our-games .badge-shape {
+    background: rgba(0, 0, 0, 0.24);
+    font-size: 14px;
+    padding: 0 10px;
+    color: var(--color-white);
+}
+
+.our-games .badge-one {
+    left: 10px;
+    top: 10px;
+}
+
+.our-games .badge-two {
+    left: 135px;
+    top: 10px;
+}
+
+.our-games .special-badge {
+    left: 105px;
+    top: 10px;
+}
+
+.our-games .badge-three {
+    left: 10px;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.our-games .layer-parent {
+    border-radius: 12px;
+    border: transparent 2px solid;
+    transition: var(--transition-05);
+}
+
+.our-games .layer-parent img {
+    transition: var(--transition-05);
+    will-change: transform;
+}
+
+.our-games .layer {
+    transform: translateY(-100%);
+    inset: 0;
+    z-index: 2;
+    transition: var(--transition-05);
+}
+
+.our-games .layer-two {
+    transform: translateY(100%);
+    inset: 0;
+    transition: var(--transition-05);
+    z-index: 2;
+}
+
+.our-games .layer-parent:hover .layer {
+    transform: translateY(0);
+}
+
+.our-games .layer-parent:hover .layer-two {
+    transform: translateY(0);
+    background-image: linear-gradient(to top, #c9fe1c9a, #c9fe1c96, transparent 40% 100%);
+}
+
+.our-games .layer-parent:hover img {
+    transform: scale(1.05);
+}
+
+.our-games .layer-parent:hover {
+    border-color: var(--color-primary);
+}
+
+.layer {
+    bottom: 25px;
+    left: 15px;
+}
+
+.our-games .layer span {
+    font-size: 14px;
+}
+
+.our-games .layer-two span {
+    font-size: 20px;
+}
+
+.our-games span {
+    font-family: "Chakra Petch", sans-serif;
+}
+
+/* ^ END OUR GAMES SECTION */
+/* & START WE DO SECTION */
+
+.we-do .triangle-parent {
+    transition: var(--transition-05);
+}
+
+.we-do .triangle {
+    width: 20px;
+    height: 20px;
+    border-top: 10px solid var(--color-primary);
+    border-left: 10px solid var(--color-primary);
+    border-bottom: 10px solid transparent;
+    border-right: 10px solid transparent;
+    top: 0;
+    left: 0;
+    transform: translate(-100%, -100%);
+    transition: var(--transition-05);
+}
+
+.we-do .triangle-parent:hover .triangle {
+    transform: translate(10px, 10px);
+
+}
+
+.we-do .triangle-bottom {
+    width: 20px;
+    height: 20px;
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid var(--color-primary);
+    border-right: 10px solid var(--color-primary);
+    border-left: 10px solid transparent;
+    right: 0;
+    bottom: 0;
+    transform: translate(100%, 100%);
+    transition: var(--transition-05);
+}
+
+.triangle-parent:hover .triangle-bottom {
+    transform: translate(-10px, -10px);
+}
+
+.triangle-parent:hover {
+    border-color: var(--color-primary);
+}
+
+.we-do .icon-bg {
+    transition: var(--transition-05);
+}
+
+.triangle-parent:hover .icon-bg {
+    background-color: var(--color-primary);
+}
+
+.we-do .icon-self {
+    transition: var(--transition-05);
+}
+
+.triangle-parent:hover .icon-self {
+    color: var(--black-color);
+}
+
+.we-do .card-height {
+    height: 300px;
+}
+
+.slide-track {
+    animation: scroll 15s linear infinite;
+}
+
+.slide-track img {
+    width: 90px;
+    height: 90px;
+    border-radius: 20px;
+}
+
+.we-do .slider-reverse {
+    animation-direction: reverse;
+}
+
+.line-shape::after {
+    content: "";
+    position: absolute;
+    width: 50%;
+    height: 2px;
+    box-shadow: 0 0 10px var(--color-primary), 0 0 20px #cbfe1c4d;
+    background-image: linear-gradient(to right, transparent 0%, var(--color-primary) 50%, transparent 100%);
+    bottom: 0;
+    left: 25%;
+
+}
+
+.fade-overlay-left {
+    bottom: 0;
+    left: 0;
+}
+
+.fade-overlay-right {
+    bottom: 0px;
+    right: 0;
+}
+
+.fade-shape {
+    width: 100px;
+    height: 100px;
+    background-image: linear-gradient(to right, transparent 0%, var(--color-gray-900) 50%, transparent 100%);
+}
+
+.animation-part::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(ellipse 60% 40%, #cbfe1cd9, transparent);
+    top: 5%;
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0%);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+/* & END WE DO SECTION */
+/** START OUR TEAM SECTION */
+.our-team .member {
+    height: 320px;
+}
+
+.member:hover .overlay {
+    transform: translateY(0);
+}
+
+.our-team .overlay {
+    inset: 0;
+    background: rgba(0, 0, 0, 0.25);
+    transform: translateY(100%);
+    transition: 0.7s cubic-bezier(.4, 0, .2, 1);
+}
+
+.our-team .member::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    backdrop-filter: grayscale(1) brightness(0.7);
+    transition: var(--transition-05);
+    z-index: 1;
+}
+
+.member:hover::before {
+    backdrop-filter: grayscale(0) brightness(1);
+}
+
+.our-team .member img {
+    transition: 0.6s ease;
+}
+
+.our-team .direction {
+    rotate: 90deg;
+}
+
+.special-bottom {
+    bottom: 20px;
+}
+
+/* *END OUR TEAM SECTION */
+/* ~START CONTACT US SECTION */
+#contactUs input::placeholder {
+    color: var(--color-gray-300);
+    font-size: 14px;
+}
+
+#contactUs select,
+#contactUs textarea,
+#contactUs input {
+    color: var(--color-light);
+}
+
+#contactUs .location-icon {
+    width: 60px;
+    height: 60px;
+}
+
+#contactUs .community-icon {
+    width: 45px;
+    height: 45px;
+}
+
+#contactUs .form-control,
+#contactUs .form-select {
+    border: 2px solid var(--color-gray-700);
+
+}
+
+#contactUs .form-control:focus,
+#contactUs .form-select:focus {
+    box-shadow: none;
+    background-color: var(--color-gray-700);
+    border: 2px solid var(--color-primary);
+    outline: none;
+}
+
+#contactUs h4 {
+    font-size: 17px;
+}
+
+#contactUs h5 {
+    font-size: 14px;
+}
+
+#contactUs .community-box .location span {
+    font-size: 14px;
+}
+
+#contactUs .community-box .location h3 {
+    font-size: 21px;
+}
+
+.community-box {
+    background-image: linear-gradient(to right, var(--color-primary), var(--color-green-400));
+}
+
+.location li {
+    transition: var(--transition-05);
+}
+
+.location li:hover {
+    background-image: linear-gradient(#c9fe1c21);
+}
+
+/* ~END CONTACT US SECTION */
+/*? START FOOTER */
+#footer .footer-icons a:hover,
+.footer-links ul li a:hover,
+.policy a:hover {
+    color: var(--color-primary);
+}
+
+.policy a,
+.footer-links ul li a,
+#footer .footer-icons a {
+    transition: var(--transition-05);
+}
+
+.footer-logo p {
+    width: 90%;
+}
+
+/*? END FOOTER */
